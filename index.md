@@ -23,7 +23,7 @@ Localize the Pepito Cleaner extension.
 ## The novelibre application
 
 - **[novelibre](https://github.com/peter88213/novelibre/)** --
-An application for novelists who prefer to write with LibreOffice or OpenOffice, but need additional features for the organization of their work.
+A novel organizer for writers. See the big picture of your novel as you write it with LibreOffice or OpenOffice. 
 
 - **[scap_novx](https://github.com/peter88213/scap_novx/)** --
 Generate a *novelibre* project from a Scapple outline.
