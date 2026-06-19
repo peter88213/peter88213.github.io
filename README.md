@@ -23,7 +23,8 @@ Localize the Pepito Cleaner extension.
 ## The novelibre application
 
 - **[novelibre](https://github.com/peter88213/novelibre/)** --
-A novel organizer for writers. See the big picture of your novel as you write it with LibreOffice or OpenOffice. 
+A novel organizer for writers. See the big picture of your novel as you write it with LibreOffice or OpenOffice.
+
 ## The yWriter toolbox
 
 - **[yw-cnv](https://peter88213.github.io/yw-cnv/)** --
