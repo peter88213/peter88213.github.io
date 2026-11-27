@@ -22,7 +22,7 @@ Localize the Pepito Cleaner extension.
 
 ## The novelibre application
 
-- **[novelibre](https://github.com/peter88213/novelibre/)** --
+- **[novelibre](https://peter88213.github.io/novelibre-en/)** --
 A novel organizer for writers. See the big picture of your novel as you write it with LibreOffice or OpenOffice.
 
 ## The yWriter toolbox
