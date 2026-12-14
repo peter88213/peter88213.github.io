@@ -31,7 +31,7 @@ A novel organizer for writers. See the big picture of your novel as you write it
 A simple, mainly keyboard-operated text editor in fullscreen mode.
 
 - **[timeline-view-tk](https://codeberg.org/peter88213/timeline-view-tk)** --
-An interactive timeline viewer programmed with Python, using tkinter . 
+An interactive timeline viewer programmed with Python, using tkinter. 
 
 
 ## The yWriter toolbox
@@ -161,9 +161,4 @@ A novel writing application using Markdown.
 
 - **[dtd2rst](https://github.com/peter88213/dtd2rst)** --
 Generate a framework of reStructured Text pages for a DTD documentation.
-
-## A timeline viewer application and library
-
-- **[timeline-view-tk](https://github.com/peter88213/timeline-view-tk/)** --
-A timeline viewer programmed with Python, using tkinter.
 
