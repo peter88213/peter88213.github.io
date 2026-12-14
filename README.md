@@ -20,6 +20,10 @@ Use character styles instead of direct formatting to emphasize text.
 - **[poemenia](https://peter88213.github.io/poemenia/)** -- 
 Localize the Pepito Cleaner extension.
 
+- **[swapper](https://peter88213.github.io/swapper/)** --
+An OpenOffice/LibreOffice Writer extension providing a macro that swaps two characters.
+
+
 ## The novelibre application
 
 - **[novelibre](https://peter88213.github.io/novelibre-en/)** --
