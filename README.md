@@ -2,7 +2,7 @@
 
 ---
 
-# My open source projects on GitHub
+# My open source projects
 
 ---
 
@@ -24,6 +24,15 @@ Localize the Pepito Cleaner extension.
 
 - **[novelibre](https://peter88213.github.io/novelibre-en/)** --
 A novel organizer for writers. See the big picture of your novel as you write it with LibreOffice or OpenOffice.
+
+## Stand-alone applications derived from novelibre plugins
+
+- **[VintageWriter](https://codeberg.org/peter88213/VintageWriter)** --
+A simple, mainly keyboard-operated text editor in fullscreen mode.
+
+- **[timeline-view-tk](https://codeberg.org/peter88213/timeline-view-tk)** --
+An interactive timeline viewer programmed with Python, using tkinter . 
+
 
 ## The yWriter toolbox
 
